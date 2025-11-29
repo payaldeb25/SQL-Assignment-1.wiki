@@ -30,3 +30,38 @@
 # • Get employees without a manager.
 <img width="1890" height="309" alt="image" src="https://github.com/user-attachments/assets/5b338ca7-f8b3-47db-a8f1-f088f8265dce" />
 
+# • Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total
+Salary = Salary +HRA-PF.
+# • Select the employees whose last name start with ‘L’.
+<img width="1892" height="383" alt="image" src="https://github.com/user-attachments/assets/5470607c-a000-4fce-972c-91c0e1b2a486" />
+
+# • Select job IDs from employees table.
+<img width="1893" height="834" alt="image" src="https://github.com/user-attachments/assets/6efaffc2-521f-4cab-9784-30c311d060d6" />
+
+# • Find the employees in department 50.
+<img width="1890" height="822" alt="image" src="https://github.com/user-attachments/assets/e3ceb3ce-c9a4-41ce-9b9f-161a9cc6cb2b" />
+
+# • List employees with first names starting with 'A'.
+<img width="1817" height="576" alt="image" src="https://github.com/user-attachments/assets/8dcbf6c8-1efb-4b09-9404-a02ea12a4660" />
+
+# • Find employees whose names contain the letter 'e'.
+<img width="1773" height="711" alt="image" src="https://github.com/user-attachments/assets/6f32f563-c85c-45dd-91c0-2003797aec58" />
+
+# • Display employees having First Name start with ‘P’ and working in department 80.
+<img width="1895" height="827" alt="image" src="https://github.com/user-attachments/assets/8fb4ada1-41f7-4c7f-9d8e-207b96c5b9ea" />
+
+# • Show the full name (first + last name) of each employee.
+<img width="1751" height="516" alt="image" src="https://github.com/user-attachments/assets/5dfdd7e9-ce60-4444-9f91-697ea57a6bbb" />
+
+# • List employees where the salary is between 3000 and 6000.
+<img width="1909" height="823" alt="image" src="https://github.com/user-attachments/assets/1a6353f9-0303-4954-9b1f-1e6d74a0f2f1" />
+
+# • Show the employee’s first name who receive a commission.
+<img width="1697" height="861" alt="image" src="https://github.com/user-attachments/assets/d2dc0083-3e98-426e-929a-bb8e3bb07e83" />
+
+# • List employees who don’t receive a commission.
+<img width="1791" height="743" alt="image" src="https://github.com/user-attachments/assets/95c33a29-d02b-4356-ac8e-3d497d587114" />
+
+# • Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total
+Salary = Salary +HRA-PF.
+
